@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dussehra 2025 ID Card</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Login as</h2>
+<button onclick="showAdmin()">Admin</button>
+<button onclick="showUser()">User</button>
+
+<!-- Admin Form -->
+<div id="adminForm" class="hidden">
+  <h2>Admin Panel</h2>
+  <input type="text" id="name" placeholder="Enter Name"><br><br>
+  <input type="text" id="vehicle" placeholder="Enter Vehicle No"><br><br>
+  <select id="dharshanam">
+    <option value="VIP">VIP</option>
+    <option value="VVIP">VVIP</option>
+    <option value="PROTOCOL">PROTOCOL</option>
+  </select><br><br>
+  <button onclick="saveDetails()">Save</button>
+</div>
+
+<!-- User Form -->
+<div id="userForm" class="hidden">
+  <h2>User Login</h2>
+  <input type="text" id="userVehicle" placeholder="Enter Vehicle No"><br><br>
+  <button onclick="generateID()">Get ID Card</button>
+</div>
+
+<!-- ID Card -->
+<div id="idCardContainer" class="hidden">
+  <div id="idCard" class="id-card">
+    <h1>DUSSEHRA 2025</h1>
+    <h2>VIJAYAWADA</h2>
+    <img id="qrImage" alt="QR Code">
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</body>
+</html>

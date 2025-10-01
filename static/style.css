@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+.hidden { display: none; }
+.id-card {
+    width: 300px;
+    height: 400px;
+    border: 2px solid #000;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+    background-image: url('../static/bg.jpg'); /* card background */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #000;
+}
+.id-card h1, .id-card h2 {
+    margin: 10px 0;
+    color: red;  /* red text color */
+    font-weight: bold; /* optional, makes it look nicer */
+}
+.id-card img {
+    margin-top: 20px;
+    width: 150px;
+    height: 150px;
+}
